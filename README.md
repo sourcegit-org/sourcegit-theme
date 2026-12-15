@@ -128,3 +128,9 @@ Open `Preference` -> `Appearance`, choose the json file you just created in `The
 
 [Trae Theme](./themes/TraeTheme.json) from [@ryan-sdjr](https://github.com/ryan-sdjr) based on [Trae IDE](https://www.trae.ai/).
 ![Trae Theme](screenshots/TraeTheme.png)
+
+[ZenburnLight](./themes/ZenburnLight.json) from [@efex](https://github.com/empirefx) based on the [Zenburn](https://github.com/jnurmine/Zenburn) color scheme.
+![ZenburnLight](screenshots/ZenburnLight.png)
+
+[ZenburnDark](./themes/ZenburnDark.json) from [@efex](https://github.com/empirefx) based on the [Zenburn](https://github.com/jnurmine/Zenburn) color scheme.
+![ZenburnDark](screenshots/ZenburnDark.png)
