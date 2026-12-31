@@ -128,3 +128,6 @@ Open `Preference` -> `Appearance`, choose the json file you just created in `The
 
 [Trae Theme](./themes/TraeTheme.json) from [@ryan-sdjr](https://github.com/ryan-sdjr) based on [Trae IDE](https://www.trae.ai/).
 ![Trae Theme](screenshots/TraeTheme.png)
+
+[Sourcetree Dark](./themes/SourcetreeDark.json) from [@GithubGaoYang](https://github.com/GithubGaoYang), inspired by [Sourcetree](https://www.sourcetreeapp.com/) in dark mode on macOS.
+![Sourcetree Dark](screenshots/SourcetreeDark.png)
